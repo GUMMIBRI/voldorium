@@ -278,3 +278,13 @@ of the game. Third-party parts keep their own licenses:
   or taken from your own checkout, at build time; they are not stored here. The patches in
   `flycast-trace/` and `port/m0/flycast-hooks/` apply to a Flycast checkout and are offered
   under the GPL-2.0.
+
+<!-- gummibri-kofi -->
+## Support GUMMIBRI's port work
+
+If you would like to support GUMMIBRI's work on this fork, [buy a coffee on Ko-fi](https://ko-fi.com/gummibri). Support is optional.
+
+[<img src="https://raw.githubusercontent.com/GUMMIBRI/parasite-eve-ps5/main/docs/support/kofi.svg" alt="Scan to support GUMMIBRI on Ko-fi" width="160" height="160">](https://ko-fi.com/gummibri)
+
+https://ko-fi.com/gummibri
+<!-- /gummibri-kofi -->
